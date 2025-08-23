@@ -71,7 +71,6 @@ export default function AboutPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
       <header className="border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
@@ -126,25 +125,20 @@ export default function AboutPage() {
         </div>
       </header>
 
-      {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-sky-600 to-indigo-100">
+      <section className="py-20 bg-[url('/gedung2.jpg')] bg-cover">
         <div className="container mx-auto px-4 text-center">
-          <Badge className="mb-4 bg-primary/10 text-primary hover:bg-primary/20">
-            Tentang Perusahaan
-          </Badge>
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+          <h1 className="text-4xl md:text-6xl font-bold text-blue-900 mb-6">
             Tentang
-            <span className="text-primary"> Kami</span>
+            <span className="text-white"> Kami</span>
           </h1>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-white mb-8 max-w-3xl mx-auto">
             PT. One Seulanga Nusantara adalah perusahaan swasta yang
             mengedepankan inovasi dalam memberikan solusi terbaik untuk
-            kebutuhan bisnis Anda.
+            kebutuhan Anda.
           </p>
         </div>
       </section>
 
-      {/* Company Story */}
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -153,22 +147,24 @@ export default function AboutPage() {
                 Sejarah Perusahaan
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                Didirikan dengan visi untuk menjadi perusahaan terdepan dalam
-                memberikan solusi inovatif, PT. One Seulanga Nusantara telah
-                berkembang menjadi mitra terpercaya bagi berbagai industri di
-                Indonesia.
+                PT. One Seulanga Nusantara, sebuah perusahaan swasta yang
+                mengedepankan inovasi dan profesionalisme dalam menyediakan
+                solusi yang tepat bagi berbagai kebutuhan bisnis. Kami
+                berkomitmen untuk memberikan layanan terbaik dalam berbagai
+                bidang, meliputi penyediaan barang dan jasa, penyediaan layanan
+                jaringan berbasis teknologi terkini, serta penyediaan tenaga
+                kerja yang handal dan terlatih
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Dengan pengalaman lebih dari 15 tahun, kami telah membuktikan
-                komitmen dalam memberikan layanan berkualitas tinggi melalui
-                empat divisi utama: Contractor, Supplier, Cleaning Service, dan
-                Provider.
+                Sebagai perusahaan yang bergerak di sektor yang sangat dinamis,
+                PT. One Seulanga Nusantara memanfaatkan teknologi untuk
+                menciptakan nilai tambah bagi para klien kami. Kami tidak hanya
+                menyediakan barang dan jasa berkualitas tinggi, tetapi juga
+                menawarkan solusi jaringan nirkabel yang efisien dan
+                terintegrasi, guna mendukung kebutuhan komunikasi dan
+                konektivitas yang terus berkembang
               </p>
-              <p className="text-lg text-gray-600">
-                Kami percaya bahwa inovasi dan kualitas adalah kunci kesuksesan
-                jangka panjang, dan hal ini tercermin dalam setiap proyek yang
-                kami kerjakan.
-              </p>
+              <p className="text-lg text-gray-600"></p>
             </div>
             <div className="grid grid-cols-2 gap-4">
               {achievements.map((achievement, index) => (
@@ -196,7 +192,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Vision & Mission */}
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
@@ -219,13 +214,50 @@ export default function AboutPage() {
                   Visi
                 </CardTitle>
               </CardHeader>
-              <CardContent className="text-center">
-                <p className="text-lg text-gray-600 leading-relaxed">
-                  Menjadi perusahaan terdepan di Indonesia yang memberikan
-                  solusi inovatif dan berkelanjutan dalam bidang konstruksi,
-                  supply chain, cleaning service, dan provider services dengan
-                  standar kualitas internasional.
-                </p>
+              <CardContent>
+                <ul className="space-y-3 text-gray-600">
+                  <li className="flex items-start">
+                    <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                    <span>
+                      Menjadi perusahaan terdepan yang menyediakan solusi
+                      inovatif di bidang penyediaan barang dan jasa, layanan
+                      jaringan, dan tenaga kerja di Indonesia
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                    <span>
+                      Mewujudkan sinergi teknologi dan sumber daya manusia yang
+                      terintegrasi untuk menciptakan solusi yang efisien,
+                      efektif, dan berkelanjutan bagi klien kami
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                    <span>
+                      Menjadi mitra terpercaya dalam membantu
+                      perusahaan-perusahaan lokal dan internasional untuk
+                      berkembang dengan memanfaatkan teknologi terkini dan
+                      sumber daya yang handal.
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                    <span>
+                      Menciptakan dampak positif bagi industri Indonesia dengan
+                      terus berinovasi dalam penyediaan layanan dan produk yang
+                      berkualitas tinggi
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                    <span>
+                      Mengembangkan jaringan kemitraan yang luas di berbagai
+                      sektor untuk memperkuat posisi kami sebagai pemimpin di
+                      pasar global.
+                    </span>
+                  </li>
+                </ul>
               </CardContent>
             </Card>
 
@@ -243,28 +275,41 @@ export default function AboutPage() {
                   <li className="flex items-start">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
                     <span>
-                      Memberikan layanan berkualitas tinggi dengan teknologi
-                      terdepan
+                      Memberikan solusi yang tepat waktu dan berkualitas tinggi
+                      dalam penyediaan barang dan jasa untuk memenuhi kebutuhan
+                      bisnis klien kami.
                     </span>
                   </li>
                   <li className="flex items-start">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
                     <span>
-                      Mengembangkan sumber daya manusia yang profesional dan
-                      kompeten
+                      Menyediakan layanan jaringan berbasis teknologi terkini
+                      yang mendukung perkembangan komunikasi dan konektivitas
+                      yang efisien bagi berbagai sektor industri
                     </span>
                   </li>
                   <li className="flex items-start">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
                     <span>
-                      Membangun kemitraan strategis yang saling menguntungkan
+                      Mengembangkan dan menyediakan tenaga kerja yang terampil
+                      dan kompeten, guna mendukung kelancaran operasional serta
+                      meningkatkan produktivitas perusahaan klien kami.
                     </span>
                   </li>
                   <li className="flex items-start">
                     <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
                     <span>
-                      Berkontribusi positif terhadap pembangunan ekonomi
-                      nasional
+                      Terus berinovasi dalam mengadopsi teknologi terbaru dan
+                      metodologi terbaik untuk memastikan layanan yang kami
+                      berikan selalu relevan dan berdaya saing tinggi
+                    </span>
+                  </li>
+                  <li className="flex items-start">
+                    <div className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></div>
+                    <span>
+                      Menjalin hubungan yang kuat dengan para stakeholder
+                      melalui kepercayaan, transparansi, dan komitmen terhadap
+                      keberhasilan bersama.
                     </span>
                   </li>
                 </ul>
@@ -274,7 +319,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Values Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
@@ -310,79 +354,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Services Overview */}
-      <section className="py-20 bg-gradient-to-br from-primary/5 to-accent/5">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Layanan Kami
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Empat divisi utama yang saling terintegrasi untuk memberikan
-              solusi komprehensif.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <Card className="text-center border-0 shadow-md hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <CardTitle className="text-primary text-xl font-bold">
-                  CONTRACTOR
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600">
-                  Layanan konstruksi dan infrastruktur dengan standar kualitas
-                  tinggi.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="text-center border-0 shadow-md hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <CardTitle className="text-primary text-xl font-bold">
-                  SUPPLIER
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600">
-                  Pengadaan dan distribusi material berkualitas untuk berbagai
-                  kebutuhan.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="text-center border-0 shadow-md hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <CardTitle className="text-primary text-xl font-bold">
-                  CLEANING SERVICE
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600">
-                  Layanan kebersihan profesional untuk berbagai jenis fasilitas.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="text-center border-0 shadow-md hover:shadow-lg transition-shadow">
-              <CardHeader>
-                <CardTitle className="text-primary text-xl font-bold">
-                  PROVIDER
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-600">
-                  Solusi terintegrasi dan konsultasi untuk kebutuhan bisnis
-                  Anda.
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Footer */}
       <footer className="bg-gray-900 text-white py-12">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-4 gap-8">
@@ -450,14 +421,14 @@ export default function AboutPage() {
             <div>
               <h3 className="font-semibold mb-4">Kontak</h3>
               <ul className="space-y-2 text-gray-400">
-                <li>+62 123 456 7890</li>
-                <li>info@oneseulanga.com</li>
+                <li>+0641 - 22502</li>
+                <li>oneseulanganusantara@yahoo.com</li>
                 <li>Jakarta, Indonesia</li>
               </ul>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 PT. One Seulanga Nusantara. All rights reserved.</p>
+            <p>&copy; 2025 PT. One Seulanga Nusantara. All rights reserved.</p>
           </div>
         </div>
       </footer>

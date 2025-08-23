@@ -16,7 +16,6 @@ import {
   Phone,
   Mail,
   MapPin,
-  ArrowRight,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -26,25 +25,25 @@ export default function HomePage() {
       icon: <Wrench className="h-8 w-8" />,
       title: "CONTRACTOR",
       description:
-        "Layanan kontraktor profesional untuk berbagai proyek konstruksi dan infrastruktur dengan standar kualitas tinggi.",
+        "Merupakan salah satu layanan kami dengan menghadirkan tenaga kerja yang berkompeten dan memiliki standar khusus yang sudah diakui nasiona.",
     },
     {
       icon: <Package className="h-8 w-8" />,
       title: "SUPPLIER",
       description:
-        "Penyedia material dan peralatan berkualitas untuk mendukung kebutuhan industri dan konstruksi.",
+        "kami memiliki layanan supplier yang terintegritas dan terpecaya yang akan  membantu anda dalam menemukan sebuah produk dengan kualitas terbaik",
     },
     {
       icon: <Sparkles className="h-8 w-8" />,
       title: "CLEANING SERVICE",
       description:
-        "Jasa kebersihan profesional untuk gedung perkantoran, industri, dan fasilitas komersial.",
+        "Kami juga menyediakan layanan Cleaning Service dengan kulitas nomor satu yang didukung oleh tenaga kerja  profesiaonal dan terpercaya",
     },
     {
       icon: <Users className="h-8 w-8" />,
       title: "PROVIDER",
       description:
-        "Penyedia solusi terintegrasi untuk berbagai kebutuhan bisnis dan operasional perusahaan.",
+        "Salah satu penyedia provider dengan  kualitas jaringan yang sudah memenuhi standart layanan nasional yang dapat berkontribusi mendukung pembangunan jaringan di seluruh pelosok negri",
     },
   ];
 
@@ -103,30 +102,17 @@ export default function HomePage() {
           </div>
         </div>
       </header>
-
-      <section className="py-20 bg-gradient-to-br from-sky-600 to-indigo-100">
+      <section className="py-48 bg-[url('/gedung.jpg')] bg-cover">
         <div className="container mx-auto px-4 text-center">
-          <Badge className="mb-4 bg-blue-100 text-blue-800 hover:bg-blue-200">
-            Perusahaan Inovatif Terdepan
-          </Badge>
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+          <h1 className="text-4xl md:text-6xl font-bold text-blue-900 mb-6">
             PT. One Seulanga
-            <span className="text-primary"> Nusantara</span>
+            <span className="text-white"> Nusantara</span>
           </h1>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-white mb-8 max-w-3xl mx-auto">
             Perusahaan swasta yang mengedepankan inovasi dalam memberikan
             layanan terbaik di bidang kontraktor, supplier, cleaning service,
             dan provider solutions.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-primary hover:bg-primary/90">
-              Jelajahi Layanan
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Button>
-            <Button size="lg" variant="outline">
-              Hubungi Kami
-            </Button>
-          </div>
         </div>
       </section>
 
@@ -179,9 +165,12 @@ export default function HomePage() {
               </h2>
               <p className="text-lg text-gray-600 mb-6">
                 PT. One Seulanga Nusantara adalah perusahaan swasta yang
-                berdedikasi untuk memberikan solusi inovatif dan berkualitas
-                tinggi. Dengan pengalaman bertahun-tahun, kami telah menjadi
-                mitra terpercaya dalam berbagai sektor industri.
+                mengedepankan inovasi dan profesionalisme dalam menyediakan
+                solusi yang tepat bagi berbagai kebutuhan bisnis. Kami
+                berkomitmen untuk memberikan layanan terbaik dalam berbagai
+                bidang, meliputi penyediaan barang dan jasa, penyediaan layanan
+                jaringan berbasis teknologi terkini, serta penyediaan tenaga
+                kerja yang handal dan terlatih
               </p>
               <div className="space-y-4">
                 <div className="flex items-center space-x-3">
@@ -206,7 +195,7 @@ export default function HomePage() {
             </div>
             <div className="relative">
               <img
-                src="/placeholder-v3ljj.png"
+                src="/gedung.jpg"
                 alt="PT. One Seulanga Nusantara Office"
                 className="rounded-lg shadow-lg"
               />
@@ -235,7 +224,7 @@ export default function HomePage() {
                 <CardTitle>Telepon</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-gray-600">+62 123 456 7890</p>
+                <p className="text-gray-600">+0641 - 22502</p>
               </CardContent>
             </Card>
 

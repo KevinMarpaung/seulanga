@@ -80,7 +80,6 @@ export default function CompanyPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
       <header className="border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
@@ -135,17 +134,13 @@ export default function CompanyPage() {
         </div>
       </header>
 
-      {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-sky-600 to-indigo-100">
+      <section className="py-20 bg-[url('/gedung.jpg')] bg-cover">
         <div className="container mx-auto px-4 text-center">
-          <Badge className="mb-4 bg-primary/10 text-primary hover:bg-primary/20">
-            Struktur Organisasi
-          </Badge>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
             Struktur
             <span className="text-primary"> Organisasi</span>
           </h1>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-white mb-8 max-w-3xl mx-auto">
             Tim profesional yang berpengalaman dan berdedikasi dengan struktur
             organisasi yang solid dan efektif untuk memberikan layanan terbaik
             kepada klien.
@@ -153,169 +148,98 @@ export default function CompanyPage() {
         </div>
       </section>
 
-      {/* Leadership Section */}
       <section className="py-20">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Jajaran Direksi
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Dipimpin oleh para profesional berpengalaman yang berkomitmen
-              untuk mengembangkan perusahaan dengan visi inovatif dan
-              kepemimpinan yang kuat.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {leadership.map((leader, index) => (
-              <Card
-                key={index}
-                className="group hover:shadow-lg transition-all duration-300 border-0 shadow-md"
-              >
-                <CardHeader className="text-center pb-4">
-                  <div className="mx-auto mb-4 p-4 bg-primary/10 rounded-full text-primary group-hover:bg-primary group-hover:text-white transition-colors">
-                    {leader.icon}
-                  </div>
-                  <CardTitle className="text-xl font-bold text-gray-900">
-                    {leader.name}
-                  </CardTitle>
-                  <Badge className="bg-primary/10 text-primary hover:bg-primary/20">
-                    {leader.position}
-                  </Badge>
-                </CardHeader>
-                <CardContent className="text-center">
-                  <CardDescription className="text-gray-600 mb-4">
-                    {leader.description}
-                  </CardDescription>
-                  <p className="text-sm text-primary font-medium">
-                    {leader.experience}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Departments Section */}
-      <section className="py-20 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Struktur Divisi
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Organisasi yang terstruktur dengan divisi-divisi yang fokus pada
-              keahlian masing-masing untuk memberikan layanan optimal dan
-              terintegrasi.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {departments.map((dept, index) => (
-              <Card
-                key={index}
-                className="hover:shadow-lg transition-all duration-300 border-0 shadow-md"
-              >
-                <CardHeader>
-                  <div className="flex items-center justify-between mb-2">
-                    <CardTitle className="text-lg font-bold text-gray-900">
-                      {dept.name}
-                    </CardTitle>
-                    <Badge
-                      variant="secondary"
-                      className="bg-primary/10 text-primary"
-                    >
-                      <Users className="h-3 w-3 mr-1" />
-                      {dept.members}
-                    </Badge>
-                  </div>
-                  <p className="text-sm text-primary font-medium">
-                    Kepala: {dept.head}
-                  </p>
-                </CardHeader>
-                <CardContent>
-                  <CardDescription className="text-gray-600">
-                    {dept.description}
-                  </CardDescription>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Organizational Chart Section */}
-      <section className="py-20">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Bagan Organisasi
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Struktur hierarki organisasi yang menunjukkan alur koordinasi dan
-              tanggung jawab setiap divisi.
-            </p>
-          </div>
+          <div className="text-center mb-16"></div>
 
           <div className="max-w-4xl mx-auto">
             <div className="flex flex-col items-center space-y-8">
-              {/* Top Level - Direktur Utama */}
               <Card className="w-64 text-center border-2 border-primary shadow-lg">
                 <CardHeader className="pb-2">
                   <Crown className="h-8 w-8 mx-auto text-primary mb-2" />
-                  <CardTitle className="text-lg">Direktur Utama</CardTitle>
-                  <p className="text-sm text-gray-600">Budi Santoso</p>
+                  <CardTitle className="text-lg">Komisaris Utama</CardTitle>
                 </CardHeader>
               </Card>
-
-              {/* Second Level - Other Directors */}
-              <div className="grid md:grid-cols-2 gap-8">
+              <div className="grid md:grid-cols-1 gap-8">
                 <Card className="w-64 text-center border shadow-md">
                   <CardHeader className="pb-2">
-                    <Shield className="h-6 w-6 mx-auto text-primary mb-2" />
-                    <CardTitle className="text-base">
-                      Direktur Operasional
-                    </CardTitle>
-                    <p className="text-sm text-gray-600">Sari Wijaya</p>
+                    <Briefcase className="h-6 w-6 mx-auto text-primary mb-2" />
+                    <CardTitle className="text-base">Komisaris</CardTitle>
                   </CardHeader>
                 </Card>
                 <Card className="w-64 text-center border shadow-md">
                   <CardHeader className="pb-2">
                     <Briefcase className="h-6 w-6 mx-auto text-primary mb-2" />
-                    <CardTitle className="text-base">
-                      Direktur Keuangan
-                    </CardTitle>
-                    <p className="text-sm text-gray-600">Ahmad Rahman</p>
+                    <CardTitle className="text-base">Direktur Utama</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-64 text-center border shadow-md">
+                  <CardHeader className="pb-2">
+                    <Briefcase className="h-6 w-6 mx-auto text-primary mb-2" />
+                    <CardTitle className="text-base">Direktur </CardTitle>
                   </CardHeader>
                 </Card>
               </div>
 
-              {/* Third Level - Division Heads */}
-              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
                 <Card className="w-48 text-center border shadow-sm">
                   <CardHeader className="pb-2">
-                    <CardTitle className="text-sm">Divisi Contractor</CardTitle>
-                    <p className="text-xs text-gray-600">Ir. Joko Widodo</p>
+                    <CardTitle className="text-sm">MAN.KEUANGAN</CardTitle>
                   </CardHeader>
                 </Card>
                 <Card className="w-48 text-center border shadow-sm">
                   <CardHeader className="pb-2">
-                    <CardTitle className="text-sm">Divisi Supplier</CardTitle>
-                    <p className="text-xs text-gray-600">Dra. Maya Sari</p>
+                    <CardTitle className="text-sm">MAN.OPRASIONAL</CardTitle>
                   </CardHeader>
                 </Card>
                 <Card className="w-48 text-center border shadow-sm">
                   <CardHeader className="pb-2">
-                    <CardTitle className="text-sm">Divisi Cleaning</CardTitle>
-                    <p className="text-xs text-gray-600">Andi Pratama</p>
+                    <CardTitle className="text-sm">MAN.SDM</CardTitle>
                   </CardHeader>
                 </Card>
                 <Card className="w-48 text-center border shadow-sm">
                   <CardHeader className="pb-2">
-                    <CardTitle className="text-sm">Divisi Provider</CardTitle>
-                    <p className="text-xs text-gray-600">Dr. Lisa Permata</p>
+                    <CardTitle className="text-sm"> SPV FINANCE</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-48 text-center border shadow-sm">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm"> SPV OPRASIONAL</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-48 text-center border shadow-sm">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm">HRD</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-48 text-center border shadow-sm">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm">STAFF FINANCE</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-48 text-center border shadow-sm">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm">AHLI K3 UMUM</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-48 text-center border shadow-sm">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm"> STAFF</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-48 text-center border shadow-sm">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm">STAFF</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-48 text-center border shadow-sm">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm">AHLI K3 LISTRIK</CardTitle>
+                  </CardHeader>
+                </Card>
+                <Card className="w-48 text-center border shadow-sm">
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-sm">DSTAFF </CardTitle>
                   </CardHeader>
                 </Card>
               </div>
@@ -324,7 +248,6 @@ export default function CompanyPage() {
         </div>
       </section>
 
-      {/* Footer */}
       <footer className="bg-gray-900 text-white py-12">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-4 gap-8">
@@ -392,14 +315,14 @@ export default function CompanyPage() {
             <div>
               <h3 className="font-semibold mb-4">Kontak</h3>
               <ul className="space-y-2 text-gray-400">
-                <li>+62 123 456 7890</li>
-                <li>info@oneseulanga.com</li>
-                <li>Jakarta, Indonesia</li>
+                <li>+0641 - 22502</li>
+                <li>oneseulanganusantara@yahoo.com</li>
+                <li>Aceh, Indonesia</li>
               </ul>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 PT. One Seulanga Nusantara. All rights reserved.</p>
+            <p>&copy; 2025 PT. One Seulanga Nusantara. All rights reserved.</p>
           </div>
         </div>
       </footer>

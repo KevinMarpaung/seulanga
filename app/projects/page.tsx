@@ -7,89 +7,22 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import {
-  Building2,
-  Calendar,
-  MapPin,
-  Users,
-  CheckCircle,
-  ArrowRight,
-} from "lucide-react";
+import { Building2, Calendar, MapPin, Users, CheckCircle } from "lucide-react";
 import Link from "next/link";
 
 export default function ProjectsPage() {
   const projects = [
     {
       id: 1,
-      title: "Pembangunan Gedung Perkantoran Thamrin",
-      category: "CONTRACTOR",
-      client: "PT. Maju Bersama",
-      location: "Jakarta Pusat",
-      completedDate: "Desember 2023",
-      description:
-        "Proyek pembangunan gedung perkantoran 20 lantai dengan fasilitas modern dan teknologi green building.",
-      image: "/placeholder-wbdtz.png",
-      status: "completed",
-    },
-    {
-      id: 2,
-      title: "Pengadaan Material Konstruksi Jalan Tol",
-      category: "SUPPLIER",
-      client: "PT. Jasa Marga",
-      location: "Bandung - Cirebon",
-      completedDate: "Oktober 2023",
-      description:
-        "Pengadaan dan distribusi material konstruksi untuk pembangunan jalan tol sepanjang 85 km.",
-      image: "/highway-construction-materials.png",
-      status: "completed",
-    },
-    {
-      id: 3,
-      title: "Layanan Kebersihan Mall Central Park",
+      title: "Layanan Kebersihan ",
       category: "CLEANING SERVICE",
-      client: "Central Park Management",
-      location: "Jakarta Barat",
+      client: "PT.",
+      location: "Aceh",
       completedDate: "Ongoing",
       description:
-        "Layanan kebersihan komprehensif untuk mall dengan luas 150,000 m² termasuk area parkir dan fasilitas umum.",
+        "Layanan kebersihan komprehensif  termasuk area parkir dan fasilitas umum.",
       image: "/mall-cleaning-service.png",
       status: "ongoing",
-    },
-    {
-      id: 4,
-      title: "Sistem Manajemen Terintegrasi RS Siloam",
-      category: "PROVIDER",
-      client: "RS Siloam Hospitals",
-      location: "Jakarta Selatan",
-      completedDate: "September 2023",
-      description:
-        "Implementasi sistem manajemen terintegrasi untuk operasional rumah sakit termasuk IT infrastructure dan training.",
-      image: "/hospital-management-system-interface.png",
-      status: "completed",
-    },
-    {
-      id: 5,
-      title: "Renovasi Kantor Pusat Bank Mandiri",
-      category: "CONTRACTOR",
-      client: "Bank Mandiri",
-      location: "Jakarta Pusat",
-      completedDate: "Agustus 2023",
-      description:
-        "Renovasi total kantor pusat dengan konsep modern workspace dan implementasi teknologi terkini.",
-      image: "/placeholder-x7mmq.png",
-      status: "completed",
-    },
-    {
-      id: 6,
-      title: "Pengadaan Peralatan Medis RS Premier",
-      category: "SUPPLIER",
-      client: "RS Premier Bintaro",
-      location: "Tangerang Selatan",
-      completedDate: "November 2023",
-      description:
-        "Pengadaan peralatan medis canggih termasuk MRI, CT Scan, dan peralatan ICU untuk upgrade fasilitas rumah sakit.",
-      image: "/hospital-medical-equipment.png",
-      status: "completed",
     },
   ];
 
@@ -102,13 +35,8 @@ export default function ProjectsPage() {
     { label: "Klien Puas", value: "98%", icon: <Users className="h-6 w-6" /> },
     {
       label: "Tahun Pengalaman",
-      value: "15+",
+      value: "5+",
       icon: <Calendar className="h-6 w-6" />,
-    },
-    {
-      label: "Total Nilai Proyek",
-      value: "500M+",
-      icon: <Building2 className="h-6 w-6" />,
     },
   ];
 
@@ -118,7 +46,7 @@ export default function ProjectsPage() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
-              <Building2 className="h-8 w-8 text-blue-600" />
+              <Building2 className="h-8 w-8 text-black" />
               <div>
                 <h1 className="text-xl font-bold text-gray-900">
                   PT. One Seulanga Nusantara
@@ -168,16 +96,13 @@ export default function ProjectsPage() {
         </div>
       </header>
 
-      <section className="py-20 bg-gradient-to-br from-sky-600 to-indigo-100">
+      <section className="py-20 bg-[url('/gedung.jpg')] bg-cover">
         <div className="container mx-auto px-4 text-center">
-          <Badge className="mb-4 bg-blue-100 text-blue-800 hover:bg-blue-200">
-            Portfolio Proyek
-          </Badge>
-          <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+          <h1 className="text-4xl md:text-6xl font-bold text-blue-900 mb-6">
             Proyek
-            <span className=""> Terdahulu</span>
+            <span className="text-white"> Terdahulu</span>
           </h1>
-          <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-white mb-8 max-w-3xl mx-auto">
             Rekam jejak keberhasilan kami dalam menyelesaikan berbagai proyek
             dengan standar kualitas tinggi dan kepuasan klien yang optimal.
           </p>
@@ -186,10 +111,10 @@ export default function ProjectsPage() {
 
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-3 gap-8">
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="mx-auto mb-4 p-3 bg-blue-100 rounded-full text-blue-600 w-fit">
+                <div className="mx-auto mb-4 p-3 bg-blue-100 rounded-full text-black w-fit">
                   {stat.icon}
                 </div>
                 <div className="text-3xl font-bold text-gray-900 mb-2">
@@ -288,27 +213,6 @@ export default function ProjectsPage() {
         </div>
       </section>
 
-      <section className="py-20">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-            Siap Memulai Proyek Bersama Kami?
-          </h2>
-          <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
-            Bergabunglah dengan klien-klien kami yang telah merasakan kepuasan
-            bekerja sama dengan PT. One Seulanga Nusantara.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-primary hover:bg-primary/90">
-              Konsultasi Gratis
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Button>
-            <Button size="lg" variant="outline">
-              Download Portfolio
-            </Button>
-          </div>
-        </div>
-      </section>
-
       <footer className="bg-gray-900 text-white py-12">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-4 gap-8">
@@ -376,14 +280,14 @@ export default function ProjectsPage() {
             <div>
               <h3 className="font-semibold mb-4">Kontak</h3>
               <ul className="space-y-2 text-gray-400">
-                <li>+62 123 456 7890</li>
-                <li>info@oneseulanga.com</li>
-                <li>Jakarta, Indonesia</li>
+                <li>+0641 - 22502</li>
+                <li>oneseulanganusantara@yahoo.com</li>
+                <li>Aceh, Indonesia</li>
               </ul>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 PT. One Seulanga Nusantara. All rights reserved.</p>
+            <p>&copy; 2025 PT. One Seulanga Nusantara. All rights reserved.</p>
           </div>
         </div>
       </footer>

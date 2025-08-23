@@ -47,7 +47,6 @@ export default function NewsDetailPage() {
   if (!newsItem) {
     return (
       <div className="min-h-screen bg-background">
-        {/* Header */}
         <header className="border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
           <div className="container mx-auto px-4 py-4">
             <div className="flex items-center justify-between">
@@ -99,7 +98,6 @@ export default function NewsDetailPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Header */}
       <header className="border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
@@ -135,7 +133,6 @@ export default function NewsDetailPage() {
         </div>
       </header>
 
-      {/* Back Button */}
       <div className="container mx-auto px-4 py-6">
         <Link href="/news">
           <Button variant="ghost" className="text-primary hover:text-primary/90">
@@ -144,11 +141,8 @@ export default function NewsDetailPage() {
           </Button>
         </Link>
       </div>
-
-      {/* Article Content */}
       <article className="container mx-auto px-4 pb-16">
         <div className="max-w-4xl mx-auto">
-          {/* Article Header */}
           <header className="mb-8">
             <div className="flex items-center gap-4 mb-4">
               <Badge className="bg-blue-100 text-blue-800">{newsItem.category}</Badge>
@@ -171,7 +165,6 @@ export default function NewsDetailPage() {
             </div>
           </header>
 
-          {/* Article Body */}
           <div className="prose prose-lg max-w-none">
             <div className="text-gray-700 leading-relaxed">
               {newsItem.content.split("\n\n").map((paragraph, index) => (
@@ -182,7 +175,6 @@ export default function NewsDetailPage() {
             </div>
           </div>
 
-          {/* Article Footer */}
           <footer className="mt-12 pt-8 border-t">
             <div className="flex items-center justify-between">
               <div className="text-sm text-gray-500">

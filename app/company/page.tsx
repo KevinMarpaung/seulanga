@@ -1,83 +1,9 @@
 import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Building2, Users, Crown, Shield, Briefcase } from "lucide-react";
+import { Card, CardHeader, CardTitle } from "@/components/ui/card";
+import { Building2, Crown, Briefcase } from "lucide-react";
 import Link from "next/link";
 
 export default function CompanyPage() {
-  const leadership = [
-    {
-      name: "Budi Santoso",
-      position: "Direktur Utama",
-      icon: <Crown className="h-8 w-8" />,
-      description:
-        "Memimpin visi strategis perusahaan dan mengawasi seluruh operasional bisnis.",
-      experience:
-        "15+ tahun pengalaman di industri konstruksi dan infrastruktur",
-    },
-    {
-      name: "Sari Wijaya",
-      position: "Direktur Operasional",
-      icon: <Shield className="h-8 w-8" />,
-      description:
-        "Bertanggung jawab atas operasional harian dan implementasi kebijakan perusahaan.",
-      experience: "12+ tahun pengalaman dalam manajemen operasional",
-    },
-    {
-      name: "Ahmad Rahman",
-      position: "Direktur Keuangan",
-      icon: <Briefcase className="h-8 w-8" />,
-      description:
-        "Mengelola aspek keuangan, perencanaan anggaran, dan strategi investasi perusahaan.",
-      experience: "10+ tahun pengalaman di bidang keuangan korporat",
-    },
-  ];
-
-  const departments = [
-    {
-      name: "Divisi Contractor",
-      head: "Ir. Joko Widodo",
-      members: 25,
-      description: "Menangani proyek-proyek konstruksi dan infrastruktur",
-    },
-    {
-      name: "Divisi Supplier",
-      head: "Dra. Maya Sari",
-      members: 18,
-      description: "Mengelola pengadaan dan distribusi material",
-    },
-    {
-      name: "Divisi Cleaning Service",
-      head: "Andi Pratama",
-      members: 35,
-      description: "Menyediakan layanan kebersihan profesional",
-    },
-    {
-      name: "Divisi Provider",
-      head: "Dr. Lisa Permata",
-      members: 22,
-      description: "Memberikan solusi terintegrasi untuk klien",
-    },
-    {
-      name: "Divisi HR & Admin",
-      head: "Rini Kusuma",
-      members: 12,
-      description: "Mengelola sumber daya manusia dan administrasi",
-    },
-    {
-      name: "Divisi Keuangan",
-      head: "Bambang Sutrisno",
-      members: 8,
-      description: "Menangani aspek keuangan dan akuntansi",
-    },
-  ];
-
   return (
     <div className="min-h-screen bg-background">
       <header className="border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">

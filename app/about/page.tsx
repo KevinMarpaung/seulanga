@@ -77,7 +77,7 @@ export default function AboutPage() {
               <Building2 className="h-8 w-8 text-primary" />
               <div>
                 <h1 className="text-xl font-bold text-gray-900">
-                  PT. One Seulanga Nusantara
+                  One Seulanga Nusantara
                 </h1>
                 <p className="text-sm text-gray-600">Innovation & Excellence</p>
               </div>
@@ -98,11 +98,18 @@ export default function AboutPage() {
               >
                 Struktur
               </Link>
+
               <Link
-                href="/projects"
+                href="/gallery"
                 className="text-gray-700 hover:text-primary transition-colors"
               >
-                Proyek
+                Galeri
+              </Link>
+              <Link
+                href="/career"
+                className="text-gray-700 hover:text-primary transition-colors"
+              >
+                Karir
               </Link>
               <Link
                 href="/news"
@@ -131,9 +138,8 @@ export default function AboutPage() {
             <span className="text-white"> Kami</span>
           </h1>
           <p className="text-xl text-white mb-8 max-w-3xl mx-auto">
-            PT. One Seulanga Nusantara adalah perusahaan swasta yang
-            mengedepankan inovasi dalam memberikan solusi terbaik untuk
-            kebutuhan Anda.
+            One Seulanga Nusantara adalah perusahaan swasta yang mengedepankan
+            inovasi dalam memberikan solusi terbaik untuk kebutuhan Anda.
           </p>
         </div>
       </section>
@@ -146,7 +152,7 @@ export default function AboutPage() {
                 Sejarah Perusahaan
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                PT. One Seulanga Nusantara, sebuah perusahaan swasta yang
+                One Seulanga Nusantara, sebuah perusahaan swasta yang
                 mengedepankan inovasi dan profesionalisme dalam menyediakan
                 solusi yang tepat bagi berbagai kebutuhan bisnis. Kami
                 berkomitmen untuk memberikan layanan terbaik dalam berbagai
@@ -156,12 +162,12 @@ export default function AboutPage() {
               </p>
               <p className="text-lg text-gray-600 mb-6">
                 Sebagai perusahaan yang bergerak di sektor yang sangat dinamis,
-                PT. One Seulanga Nusantara memanfaatkan teknologi untuk
-                menciptakan nilai tambah bagi para klien kami. Kami tidak hanya
-                menyediakan barang dan jasa berkualitas tinggi, tetapi juga
-                menawarkan solusi jaringan nirkabel yang efisien dan
-                terintegrasi, guna mendukung kebutuhan komunikasi dan
-                konektivitas yang terus berkembang
+                One Seulanga Nusantara memanfaatkan teknologi untuk menciptakan
+                nilai tambah bagi para klien kami. Kami tidak hanya menyediakan
+                barang dan jasa berkualitas tinggi, tetapi juga menawarkan
+                solusi jaringan nirkabel yang efisien dan terintegrasi, guna
+                mendukung kebutuhan komunikasi dan konektivitas yang terus
+                berkembang
               </p>
               <p className="text-lg text-gray-600"></p>
             </div>
@@ -359,7 +365,7 @@ export default function AboutPage() {
             <div>
               <div className="flex items-center space-x-3 mb-4">
                 <Building2 className="h-6 w-6 text-primary" />
-                <span className="font-bold">PT. One Seulanga Nusantara</span>
+                <span className="font-bold">One Seulanga Nusantara</span>
               </div>
               <p className="text-gray-400">
                 Perusahaan inovatif yang memberikan solusi terbaik untuk
@@ -399,14 +405,7 @@ export default function AboutPage() {
                     Struktur
                   </Link>
                 </li>
-                <li>
-                  <Link
-                    href="/projects"
-                    className="hover:text-white transition-colors"
-                  >
-                    Proyek
-                  </Link>
-                </li>
+
                 <li>
                   <Link
                     href="/news"
@@ -427,7 +426,7 @@ export default function AboutPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 PT. One Seulanga Nusantara. All rights reserved.</p>
+            <p>&copy; 2025 One Seulanga Nusantara. All rights reserved.</p>
           </div>
         </div>
       </footer>

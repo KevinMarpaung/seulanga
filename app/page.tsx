@@ -56,7 +56,7 @@ export default function HomePage() {
               <Building2 className="h-8 w-8 text-primary" />
               <div>
                 <h1 className="text-xl font-bold text-gray-900">
-                  PT. One Seulanga Nusantara
+                  One Seulanga Nusantara
                 </h1>
                 <p className="text-sm text-gray-600">Innovation & Excellence</p>
               </div>
@@ -78,10 +78,16 @@ export default function HomePage() {
                 Struktur
               </Link>
               <Link
-                href="/projects"
+                href="/gallery"
                 className="text-gray-700 hover:text-primary transition-colors"
               >
-                Proyek
+                Galeri
+              </Link>
+              <Link
+                href="/career"
+                className="text-gray-700 hover:text-primary transition-colors"
+              >
+                Karir
               </Link>
               <Link
                 href="/news"
@@ -105,7 +111,7 @@ export default function HomePage() {
       <section className="py-48 bg-[url('/gedung.jpg')] bg-cover">
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-blue-900 mb-6">
-            PT. One Seulanga
+            One Seulanga
             <span className="text-white"> Nusantara</span>
           </h1>
           <p className="text-xl text-white mb-8 max-w-3xl mx-auto">
@@ -301,14 +307,7 @@ export default function HomePage() {
                     Struktur
                   </Link>
                 </li>
-                <li>
-                  <Link
-                    href="/projects"
-                    className="hover:text-white transition-colors"
-                  >
-                    Proyek
-                  </Link>
-                </li>
+
                 <li>
                   <Link
                     href="/news"

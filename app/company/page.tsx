@@ -13,7 +13,7 @@ export default function CompanyPage() {
               <Building2 className="h-8 w-8 text-primary" />
               <div>
                 <h1 className="text-xl font-bold text-gray-900">
-                  PT. One Seulanga Nusantara
+                  One Seulanga Nusantara
                 </h1>
                 <p className="text-sm text-gray-600">Innovation & Excellence</p>
               </div>
@@ -34,11 +34,18 @@ export default function CompanyPage() {
               <Link href="/company" className="text-primary font-medium">
                 Struktur
               </Link>
+
               <Link
-                href="/projects"
+                href="/gallery"
                 className="text-gray-700 hover:text-primary transition-colors"
               >
-                Proyek
+                Galeri
+              </Link>
+              <Link
+                href="/career"
+                className="text-gray-700 hover:text-primary transition-colors"
+              >
+                Karir
               </Link>
               <Link
                 href="/news"
@@ -180,7 +187,7 @@ export default function CompanyPage() {
             <div>
               <div className="flex items-center space-x-3 mb-4">
                 <Building2 className="h-6 w-6 text-primary" />
-                <span className="font-bold">PT. One Seulanga Nusantara</span>
+                <span className="font-bold">One Seulanga Nusantara</span>
               </div>
               <p className="text-gray-400">
                 Perusahaan inovatif yang memberikan solusi terbaik untuk
@@ -248,7 +255,7 @@ export default function CompanyPage() {
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2025 PT. One Seulanga Nusantara. All rights reserved.</p>
+            <p>&copy; 2025 One Seulanga Nusantara. All rights reserved.</p>
           </div>
         </div>
       </footer>

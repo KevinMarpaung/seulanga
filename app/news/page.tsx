@@ -37,11 +37,11 @@ export default function NewsPage() {
         {
           id: "1",
           title:
-            "PT. One Seulanga Nusantara Raih Penghargaan Inovasi Terbaik 2025",
+            " One Seulanga Nusantara Raih Penghargaan Inovasi Terbaik 2025",
           excerpt:
             "Perusahaan kami berhasil meraih penghargaan bergengsi dalam bidang inovasi teknologi konstruksi.",
           content:
-            'PT. One Seulanga Nusantara dengan bangga mengumumkan pencapaian penghargaan Inovasi Terbaik 2025 dalam kategori Teknologi Konstruksi. Penghargaan ini diberikan atas dedikasi perusahaan dalam mengembangkan solusi inovatif yang ramah lingkungan dan efisien dalam sektor konstruksi.\n\nDalam upaya mencapai prestasi ini, tim R&D perusahaan telah mengembangkan teknologi baru yang mampu mengurangi waktu konstruksi hingga 30% sambil mempertahankan kualitas tertinggi. Inovasi ini telah diimplementasikan dalam berbagai proyek besar di seluruh Indonesia.\n\n"Penghargaan ini merupakan bukti komitmen kami terhadap inovasi dan kualitas," ujar Direktur Utama PT. One Seulanga Nusantara. "Kami akan terus berinovasi untuk memberikan solusi terbaik bagi klien dan berkontribusi pada pembangunan Indonesia."',
+            ' One Seulanga Nusantara dengan bangga mengumumkan pencapaian penghargaan Inovasi Terbaik 2025 dalam kategori Teknologi Konstruksi. Penghargaan ini diberikan atas dedikasi perusahaan dalam mengembangkan solusi inovatif yang ramah lingkungan dan efisien dalam sektor konstruksi.\n\nDalam upaya mencapai prestasi ini, tim R&D perusahaan telah mengembangkan teknologi baru yang mampu mengurangi waktu konstruksi hingga 30% sambil mempertahankan kualitas tertinggi. Inovasi ini telah diimplementasikan dalam berbagai proyek besar di seluruh Indonesia.\n\n"Penghargaan ini merupakan bukti komitmen kami terhadap inovasi dan kualitas," ujar Direktur Utama  One Seulanga Nusantara. "Kami akan terus berinovasi untuk memberikan solusi terbaik bagi klien dan berkontribusi pada pembangunan Indonesia."',
           author: "Admin",
           date: "2025-08-18",
           category: "Penghargaan",
@@ -53,7 +53,7 @@ export default function NewsPage() {
           excerpt:
             "Layanan cleaning service profesional kini tersedia di seluruh pulau Jawa dengan standar internasional.",
           content:
-            "PT. One Seulanga Nusantara mengumumkan ekspansi layanan cleaning service ke seluruh pulau aceh. Langkah strategis ini diambil untuk memenuhi permintaan yang terus meningkat akan layanan kebersihan profesional di berbagai sektor industri.\n\nLayanan cleaning service kami menggunakan teknologi terdepan dan produk ramah lingkungan yang telah tersertifikasi internasional. Tim profesional kami telah dilatih dengan standar ISO dan siap memberikan layanan terbaik untuk gedung perkantoran, fasilitas industri, dan area komersial.\n\nDengan ekspansi ini, kami berkomitmen untuk menjadi penyedia layanan cleaning service terdepan di Indonesia, dengan fokus pada kualitas, keandalan, dan kepuasan pelanggan.",
+            "One Seulanga Nusantara mengumumkan ekspansi layanan cleaning service ke seluruh pulau aceh. Langkah strategis ini diambil untuk memenuhi permintaan yang terus meningkat akan layanan kebersihan profesional di berbagai sektor industri.\n\nLayanan cleaning service kami menggunakan teknologi terdepan dan produk ramah lingkungan yang telah tersertifikasi internasional. Tim profesional kami telah dilatih dengan standar ISO dan siap memberikan layanan terbaik untuk gedung perkantoran, fasilitas industri, dan area komersial.\n\nDengan ekspansi ini, kami berkomitmen untuk menjadi penyedia layanan cleaning service terdepan di Indonesia, dengan fokus pada kualitas, keandalan, dan kepuasan pelanggan.",
           author: "Admin",
           date: "2025-08-10",
           category: "Layanan",
@@ -74,7 +74,7 @@ export default function NewsPage() {
               <Building2 className="h-8 w-8 text-blue-600" />
               <div>
                 <h1 className="text-xl font-bold text-gray-900">
-                  PT. One Seulanga Nusantara
+                  One Seulanga Nusantara
                 </h1>
                 <p className="text-sm text-gray-600">Innovation & Excellence</p>
               </div>
@@ -98,12 +98,7 @@ export default function NewsPage() {
               >
                 Struktur
               </Link>
-              <Link
-                href="/projects"
-                className="text-gray-700 hover:text-primary transition-colors"
-              >
-                Proyek
-              </Link>
+
               <Link href="/news" className="text-primary font-medium">
                 Berita
               </Link>
@@ -127,7 +122,7 @@ export default function NewsPage() {
             Berita & Update
           </h1>
           <p className="text-xl text-white max-w-2xl mx-auto">
-            Ikuti perkembangan terbaru dan pencapaian PT. One Seulanga Nusantara
+            Ikuti perkembangan terbaru dan pencapaian One Seulanga Nusantara
           </p>
         </div>
       </section>

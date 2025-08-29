@@ -33,12 +33,11 @@ export default function CareerPage() {
       const defaultCareers: CareerItem[] = [
         {
           id: "1",
-          title: "Sales",
-          department: "Contractor",
+          title: "Teknisi Jaringan Internet",
+          department: "Teknisi",
           location: "Aceh",
           type: "full-time",
-          description:
-            "Mengelola proyek konstruksi dengan pengalaman minimal 3 tahun.",
+          description: "",
           requirements: [
             "S1 Teknik Sipil atau Arsitektur",
             "Pengalaman minimal 3 tahun sebagai Project Manager",
@@ -54,16 +53,15 @@ export default function CareerPage() {
           salary: "Rp 8.000.000 - Rp 12.000.000",
           deadline: "2025-08-22",
           published: true,
-          flyer: "/loker.jpg",
+          flyer: "/karir1.jpeg",
         },
         {
           id: "2",
-          title: "Sales Executive",
-          department: "Sales & Marketing",
+          title: "Field Collection Staff",
+          department: "Staff",
           location: "Aceh",
           type: "full-time",
-          description:
-            "Mengembangkan hubungan klien untuk meningkatkan penjualan.",
+          description: "",
           requirements: [
             "S1 semua jurusan",
             "Pengalaman sales minimal 2 tahun",
@@ -79,16 +77,15 @@ export default function CareerPage() {
           salary: "Rp 5.000.000 - Rp 8.000.000 + Komisi",
           deadline: "2025-07-25",
           published: true,
-          flyer: "/loker.jpg",
+          flyer: "/karir2.jpeg",
         },
         {
           id: "3",
-          title: "Cleaning Service Supervisor",
-          department: "Cleaning Service",
+          title: "Sales Executive",
+          department: "Sales",
           location: "Aceh",
           type: "full-time",
-          description:
-            "Mengawasi tim cleaning service dengan pengalaman supervisi minimal 2 tahun.",
+          description: "",
           requirements: [
             "SMA/SMK sederajat",
             "Pengalaman supervisi minimal 2 tahun",
@@ -104,7 +101,7 @@ export default function CareerPage() {
           salary: "Rp 4.500.000 - Rp 6.000.000",
           deadline: "2025-07-15",
           published: true,
-          flyer: "/loker.jpg",
+          flyer: "/karir3.jpeg",
         },
       ];
       setCareers(defaultCareers);
@@ -218,16 +215,16 @@ export default function CareerPage() {
               {publishedCareers.map((career) => (
                 <Card
                   key={career.id}
-                  className="hover:shadow-lg transition-shadow overflow-hidden"
+                  className="hover:shadow-lg transition-shadow overflow-hidden "
                 >
-                  <CardContent className="p-0">
+                  <CardContent className="p-2">
                     {career.flyer && (
-                      <div className="relative h-64 w-full">
+                      <div className="relative lg:h-80 h-96 w-full">
                         <Image
                           src={career.flyer || "/placeholder.svg"}
                           alt={`Lowongan ${career.title}`}
                           fill
-                          className="object-cover"
+                          className="bg-cover"
                         />
                       </div>
                     )}

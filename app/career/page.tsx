@@ -53,7 +53,7 @@ export default function CareerPage() {
           salary: "Rp 8.000.000 - Rp 12.000.000",
           deadline: "2025-08-22",
           published: true,
-          flyer: "/karir1.jpeg",
+          flyer: "/karir1.jpg",
         },
         {
           id: "2",
@@ -77,7 +77,7 @@ export default function CareerPage() {
           salary: "Rp 5.000.000 - Rp 8.000.000 + Komisi",
           deadline: "2025-07-25",
           published: true,
-          flyer: "/karir2.jpeg",
+          flyer: "/karir2.jpg",
         },
         {
           id: "3",
@@ -101,7 +101,7 @@ export default function CareerPage() {
           salary: "Rp 4.500.000 - Rp 6.000.000",
           deadline: "2025-07-15",
           published: true,
-          flyer: "/karir3.jpeg",
+          flyer: "/karir3.jpg",
         },
       ];
       setCareers(defaultCareers);

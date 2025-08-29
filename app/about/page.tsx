@@ -365,7 +365,7 @@ export default function AboutPage() {
             <div>
               <div className="flex items-center space-x-3 mb-4">
                 <Building2 className="h-6 w-6 text-primary" />
-                <span className="font-bold">One Seulanga Nusantara</span>
+                <span className="font-bold">One Seula nga Nusantara</span>
               </div>
               <p className="text-gray-400">
                 Perusahaan inovatif yang memberikan solusi terbaik untuk

@@ -170,7 +170,7 @@ export default function HomePage() {
                 Inovasi adalah Kunci Kesuksesan Kami
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                PT. One Seulanga Nusantara adalah perusahaan swasta yang
+                One Seulanga Nusantara adalah perusahaan swasta yang
                 mengedepankan inovasi dan profesionalisme dalam menyediakan
                 solusi yang tepat bagi berbagai kebutuhan bisnis. Kami
                 berkomitmen untuk memberikan layanan terbaik dalam berbagai
@@ -202,7 +202,7 @@ export default function HomePage() {
             <div className="relative">
               <img
                 src="/gedung.jpg"
-                alt="PT. One Seulanga Nusantara Office"
+                alt="One Seulanga Nusantara Office"
                 className="rounded-lg shadow-lg"
               />
             </div>
@@ -242,7 +242,7 @@ export default function HomePage() {
                 <CardTitle>Email</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-gray-600">info@oneseulanga.com</p>
+                <p className="text-gray-600">oneseulanganusantara@yahoo.com</p>
               </CardContent>
             </Card>
 
@@ -254,7 +254,7 @@ export default function HomePage() {
                 <CardTitle>Alamat</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-gray-600">Jakarta, Indonesia</p>
+                <p className="text-gray-600">Aceh, Indonesia</p>
               </CardContent>
             </Card>
           </div>
@@ -267,7 +267,7 @@ export default function HomePage() {
             <div>
               <div className="flex items-center space-x-3 mb-4">
                 <Building2 className="h-6 w-6 text-primary" />
-                <span className="font-bold">PT. One Seulanga Nusantara</span>
+                <span className="font-bold"> One Seulanga Nusantara</span>
               </div>
               <p className="text-gray-400">
                 Perusahaan inovatif yang memberikan solusi terbaik untuk

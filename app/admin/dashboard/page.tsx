@@ -354,7 +354,7 @@ export default function AdminDashboard() {
               <Building2 className="h-8 w-8 text-primary" />
               <div>
                 <h1 className="text-xl font-bold text-gray-900">
-                  PT. One Seulanga Nusantara
+                  One Seulanga Nusantara
                 </h1>
                 <p className="text-sm text-gray-600">Admin Dashboard</p>
               </div>

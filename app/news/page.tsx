@@ -37,14 +37,14 @@ export default function NewsPage() {
         {
           id: "1",
           title:
-            " One Seulanga Nusantara Raih Penghargaan Inovasi Terbaik 2025",
+            " Pelepasan Anak Kerja Prakter Sekaligus Mempresentasikan Sistem Di Hadapan Bapak Direktur Dan Jajarannya",
           excerpt:
-            "Perusahaan kami berhasil meraih penghargaan bergengsi dalam bidang inovasi teknologi konstruksi.",
+            "PT. One Seulanga Nusantara menggelar acara pelepasan mahasiswa magang sekaligus penyerahan plakat dan sertifikat pada Rabu (24/09/2025) di ruang meeting Kopi Liqa.",
           content:
-            ' One Seulanga Nusantara dengan bangga mengumumkan pencapaian penghargaan Inovasi Terbaik 2025 dalam kategori Teknologi Konstruksi. Penghargaan ini diberikan atas dedikasi perusahaan dalam mengembangkan solusi inovatif yang ramah lingkungan dan efisien dalam sektor konstruksi.\n\nDalam upaya mencapai prestasi ini, tim R&D perusahaan telah mengembangkan teknologi baru yang mampu mengurangi waktu konstruksi hingga 30% sambil mempertahankan kualitas tertinggi. Inovasi ini telah diimplementasikan dalam berbagai proyek besar di seluruh Indonesia.\n\n"Penghargaan ini merupakan bukti komitmen kami terhadap inovasi dan kualitas," ujar Direktur Utama  One Seulanga Nusantara. "Kami akan terus berinovasi untuk memberikan solusi terbaik bagi klien dan berkontribusi pada pembangunan Indonesia."',
+            "  PT. One Seulanga Nusantara menggelar acara pelepasan mahasiswa magang sekaligus penyerahan plakat dan sertifikat pada Rabu (24/09/2025) di ruang meeting Kopi Liqa. Acara ini menjadi momen penutup kegiatan magang mahasiswa dari Universitas Samudra yang telah berlangsung selama satu bulan.Dalam kesempatan tersebut, pihak perusahaan menyerahkan sertifikat magang kepada para mahasiswa sebagai bentuk pengakuan atas kerja keras dan kinerja mereka selama berada di lingkungan perusahaan. Selain itu, mahasiswa juga menyerahkan plakat kenang-kenangan kepada pihak PT. One Seulanga Nusantara sebagai tanda terima kasih atas bimbingan dan kesempatan yang telah diberikan.Acara diakhiri dengan sesi foto bersama antara mahasiswa magang dan seluruh jajaran perusahaan sebagai simbol kenangan dan silaturahmi yang terjalin baik selama kegiatan berlangsung.Dengan berakhirnya kegiatan ini, diharapkan hubungan baik antara PT. One Seulanga Nusantara dan Universitas Samudra dapat terus terjalin melalui kerja sama di bidang pendidikan dan pelatihan mahasiswa.",
           author: "Admin",
-          date: "2025-08-18",
-          category: "Penghargaan",
+          date: "2025-10-20",
+          category: "Inovasi",
           published: true,
         },
         {

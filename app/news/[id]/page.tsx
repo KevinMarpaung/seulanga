@@ -227,6 +227,14 @@ export default function NewsDetailPage() {
                   {paragraph}
                 </p>
               ))}
+              <div className="flex gap-2">
+                <div className="w-1/2 h-1/2">
+                  <img src="/inovasi.jpg" alt="" />
+                </div>
+                <div className="w-1/2 h-1/2">
+                  <img src="/inovasi1.jpeg" alt="" />
+                </div>
+              </div>
             </div>
           </div>
 

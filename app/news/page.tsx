@@ -22,6 +22,7 @@ interface NewsItem {
   date: string;
   category: string;
   published: boolean;
+  image?: string; // Tambahkan properti image
 }
 
 export default function NewsPage() {
@@ -33,31 +34,49 @@ export default function NewsPage() {
       const parsedNews = JSON.parse(savedNews);
       setNews(parsedNews.filter((item: NewsItem) => item.published));
     } else {
+      // Tambahkan image di setiap berita
       const defaultNews: NewsItem[] = [
         {
           id: "1",
           title:
-            " Pelepasan Anak Kerja Prakter Sekaligus Mempresentasikan Sistem Di Hadapan Bapak Direktur Dan Jajarannya",
+            "Pelepasan Anak Kerja Prakter Sekaligus Mempresentasikan Sistem Di Hadapan Bapak Direktur Dan Jajarannya",
           excerpt:
             "PT. One Seulanga Nusantara menggelar acara pelepasan mahasiswa magang sekaligus penyerahan plakat dan sertifikat pada Rabu (24/09/2025) di ruang meeting Kopi Liqa.",
           content:
-            "  PT. One Seulanga Nusantara menggelar acara pelepasan mahasiswa magang sekaligus penyerahan plakat dan sertifikat pada Rabu (24/09/2025) di ruang meeting Kopi Liqa. Acara ini menjadi momen penutup kegiatan magang mahasiswa dari Universitas Samudra yang telah berlangsung selama satu bulan.Dalam kesempatan tersebut, pihak perusahaan menyerahkan sertifikat magang kepada para mahasiswa sebagai bentuk pengakuan atas kerja keras dan kinerja mereka selama berada di lingkungan perusahaan. Selain itu, mahasiswa juga menyerahkan plakat kenang-kenangan kepada pihak PT. One Seulanga Nusantara sebagai tanda terima kasih atas bimbingan dan kesempatan yang telah diberikan.Acara diakhiri dengan sesi foto bersama antara mahasiswa magang dan seluruh jajaran perusahaan sebagai simbol kenangan dan silaturahmi yang terjalin baik selama kegiatan berlangsung.Dengan berakhirnya kegiatan ini, diharapkan hubungan baik antara PT. One Seulanga Nusantara dan Universitas Samudra dapat terus terjalin melalui kerja sama di bidang pendidikan dan pelatihan mahasiswa.",
+            "Langsa, 24 Oktober 2025 — PT. One Seulanga Nusantara menggelar acara pelepasan mahasiswa magang sekaligus penyerahan plakat dan sertifikat pada Rabu (24/09/2025) di ruang meeting Kopi Liqa. Acara ini menjadi momen penutup kegiatan magang mahasiswa dari Universitas Samudra yang telah berlangsung selama satu bulan.Dalam kesempatan tersebut, pihak perusahaan menyerahkan sertifikat magang kepada para mahasiswa sebagai bentuk pengakuan atas kerja keras dan kinerja mereka selama berada di lingkungan perusahaan. Selain itu, mahasiswa juga menyerahkan plakat kenang-kenangan kepada pihak PT. One Seulanga Nusantara sebagai tanda terima kasih atas bimbingan dan kesempatan yang telah diberikan.Acara diakhiri dengan sesi foto bersama antara mahasiswa magang dan seluruh jajaran perusahaan sebagai simbol kenangan dan silaturahmi yang terjalin baik selama kegiatan berlangsung.Dengan berakhirnya kegiatan ini, diharapkan hubungan baik antara PT. One Seulanga Nusantara dan Universitas Samudra dapat terus terjalin melalui kerja sama di bidang pendidikan dan pelatihan mahasiswa.",
           author: "Admin",
           date: "2025-10-20",
           category: "Inovasi",
           published: true,
+          image: "/inovasi.jpg", //
         },
         {
           id: "2",
-          title: "Ekspansi Layanan Cleaning Service ke Seluruh Jawa",
+          title:
+            "PT. One Seulanga Nusantara Resmi Luncurkan Layanan Cleaning Service Profesional",
           excerpt:
-            "Layanan cleaning service profesional kini tersedia di seluruh pulau Jawa dengan standar internasional.",
+            "PT. One Seulanga Nusantara Resmi Luncurkan Layanan Cleaning Service Profesional",
           content:
-            "One Seulanga Nusantara mengumumkan ekspansi layanan cleaning service ke seluruh pulau aceh. Langkah strategis ini diambil untuk memenuhi permintaan yang terus meningkat akan layanan kebersihan profesional di berbagai sektor industri.\n\nLayanan cleaning service kami menggunakan teknologi terdepan dan produk ramah lingkungan yang telah tersertifikasi internasional. Tim profesional kami telah dilatih dengan standar ISO dan siap memberikan layanan terbaik untuk gedung perkantoran, fasilitas industri, dan area komersial.\n\nDengan ekspansi ini, kami berkomitmen untuk menjadi penyedia layanan cleaning service terdepan di Indonesia, dengan fokus pada kualitas, keandalan, dan kepuasan pelanggan.",
+            "Sebagai langkah ekspansi bisnis di bidang jasa, PT. One Seulanga Nusantara resmi meluncurkan layanan cleaning service profesional yang ditujukan untuk sektor perkantoran, rumah sakit, dan industri.Dengan tim yang terlatih dan peralatan modern, perusahaan berkomitmen memberikan layanan kebersihan terbaik demi menciptakan lingkungan kerja yang bersih, aman, dan nyaman. Peluncuran layanan ini disambut positif oleh berbagai pihak karena dinilai dapat meningkatkan efisiensi dan produktivitas di lingkungan kerja.",
           author: "Admin",
           date: "2025-08-10",
           category: "Layanan",
           published: true,
+          image: "/cs.jpg", // ✅ gambar default untuk berita kedua
+        },
+        {
+          id: "3",
+          title:
+            "PT. One Seulanga Nusantara Kolaborasi Dengan Startup Teknologi Lokal",
+          excerpt:
+            "Perusahaan melakukan kerja sama dengan startup teknologi lokal untuk meningkatkan efisiensi layanan.",
+          content:
+            "One Seulanga Nusantara menggandeng startup teknologi lokal untuk meningkatkan efisiensi layanan dan integrasi sistem digital. Kerja sama ini fokus pada pengembangan software manajemen dan analisis data.Diharapkan kolaborasi ini mempercepat transformasi digital dan memberikan pengalaman lebih baik bagi pelanggan.`",
+          author: "Admin",
+          date: "2025-08-20",
+          category: "Kolaborasi",
+          published: true,
+          image: "/gedung2.jpg", // ✅ gambar default untuk berita kedua
         },
       ];
       localStorage.setItem("company-news", JSON.stringify(defaultNews));
@@ -67,7 +86,7 @@ export default function NewsPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <header className="border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
+      <header className="border-b bg-white/95 backdrop-blur sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <Link href="/" className="flex items-center space-x-3">
@@ -86,10 +105,7 @@ export default function NewsPage() {
               >
                 Beranda
               </Link>
-              <Link
-                href="/about"
-                className="text-gray-700 hover:text-primary transition-colors"
-              >
+              <Link href="/about" className="text-primary font-medium">
                 Tentang Kami
               </Link>
               <Link
@@ -99,7 +115,22 @@ export default function NewsPage() {
                 Struktur
               </Link>
 
-              <Link href="/news" className="text-primary font-medium">
+              <Link
+                href="/gallery"
+                className="text-gray-700 hover:text-primary transition-colors"
+              >
+                Galeri
+              </Link>
+              <Link
+                href="/career"
+                className="text-gray-700 hover:text-primary transition-colors"
+              >
+                Karir
+              </Link>
+              <Link
+                href="/news"
+                className="text-gray-700 hover:text-primary transition-colors"
+              >
                 Berita
               </Link>
               <Link
@@ -140,8 +171,15 @@ export default function NewsPage() {
               {news.map((item) => (
                 <Card
                   key={item.id}
-                  className="group hover:shadow-lg transition-all duration-300 border-0 shadow-md"
+                  className="group hover:shadow-lg transition-all duration-300 border-0 shadow-md overflow-hidden"
                 >
+                  {item.image && (
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      className="h-48 w-full object-cover"
+                    />
+                  )}
                   <CardHeader>
                     <div className="flex items-center justify-between mb-2">
                       <Badge className="bg-blue-100 text-blue-800">

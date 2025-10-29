@@ -13,14 +13,14 @@ interface GalleryItem {
   title: string;
   description: string;
   imageUrl: string;
-  category: "sales" | "pemasangan";
+  category: "sales" | "pemasangan" | "inovasi";
   published: boolean;
 }
 
 export default function GalleryPage() {
   const [galleries, setGalleries] = useState<GalleryItem[]>([]);
   const [activeCategory, setActiveCategory] = useState<
-    "all" | "sales" | "pemasangan"
+    "all" | "sales" | "pemasangan" | "inovasi"
   >("all");
 
   useEffect(() => {
@@ -51,6 +51,14 @@ export default function GalleryPage() {
           description: "Diskusi kepada konsumen",
           imageUrl: "/sales.jpg",
           category: "sales",
+          published: true,
+        },
+        {
+          id: "4",
+          title: "Pelepasan Anak Kerja Praktek",
+          description: "Pemberian Plakat",
+          imageUrl: "/inovasi1.jpeg",
+          category: "inovasi",
           published: true,
         },
       ];

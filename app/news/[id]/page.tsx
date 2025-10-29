@@ -16,6 +16,7 @@ interface NewsItem {
   date: string;
   category: string;
   published: boolean;
+  image?: string; // Tambahan: field opsional untuk gambar
 }
 
 export default function NewsDetailPage() {
@@ -50,53 +51,16 @@ export default function NewsDetailPage() {
     return (
       <div className="min-h-screen bg-background">
         <header className="border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
-          <div className="container mx-auto px-4 py-4">
-            <div className="flex items-center justify-between">
-              <Link href="/" className="flex items-center space-x-3">
-                <Building2 className="h-8 w-8 text-blue-600" />
-                <div>
-                  <h1 className="text-xl font-bold text-gray-900">
-                    One Seulanga Nusantara
-                  </h1>
-                  <p className="text-sm text-gray-600">
-                    Innovation & Excellence
-                  </p>
-                </div>
-              </Link>
-              <nav className="hidden md:flex items-center space-x-6">
-                <Link
-                  href="/"
-                  className="text-gray-700 hover:text-primary transition-colors"
-                >
-                  Beranda
-                </Link>
-                <Link
-                  href="/about"
-                  className="text-gray-700 hover:text-primary transition-colors"
-                >
-                  Tentang Kami
-                </Link>
-                <Link
-                  href="/company"
-                  className="text-gray-700 hover:text-primary transition-colors"
-                >
-                  Struktur
-                </Link>
-
-                <Link href="/news" className="text-primary font-medium">
-                  Berita
-                </Link>
-                <Link
-                  href="/admin"
-                  className="text-gray-700 hover:text-primary transition-colors"
-                >
-                  Admin
-                </Link>
-                <Button className="bg-primary hover:bg-primary/90">
-                  Hubungi Kami
-                </Button>
-              </nav>
-            </div>
+          <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+            <Link href="/" className="flex items-center space-x-3">
+              <Building2 className="h-8 w-8 text-blue-600" />
+              <div>
+                <h1 className="text-xl font-bold text-gray-900">
+                  One Seulanga Nusantara
+                </h1>
+                <p className="text-sm text-gray-600">Innovation & Excellence</p>
+              </div>
+            </Link>
           </div>
         </header>
 
@@ -120,67 +84,67 @@ export default function NewsDetailPage() {
 
   return (
     <div className="min-h-screen bg-background">
+      {/* Header */}
       <header className="border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
-            <Link href="/" className="flex items-center space-x-3">
-              <Building2 className="h-8 w-8 text-blue-600" />
-              <div>
-                <h1 className="text-xl font-bold text-gray-900">
-                  One Seulanga Nusantara
-                </h1>
-                <p className="text-sm text-gray-600">Innovation & Excellence</p>
-              </div>
+        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+          <Link href="/" className="flex items-center space-x-3">
+            <Building2 className="h-8 w-8 text-blue-600" />
+            <div>
+              <h1 className="text-xl font-bold text-gray-900">
+                One Seulanga Nusantara
+              </h1>
+              <p className="text-sm text-gray-600">Innovation & Excellence</p>
+            </div>
+          </Link>
+          <nav className="hidden md:flex items-center space-x-6">
+            <Link
+              href="/"
+              className="text-gray-700 hover:text-primary transition-colors"
+            >
+              Beranda
             </Link>
-            <nav className="hidden md:flex items-center space-x-6">
-              <Link
-                href="/"
-                className="text-gray-700 hover:text-primary transition-colors"
-              >
-                Beranda
-              </Link>
-              <Link
-                href="/about"
-                className="text-gray-700 hover:text-primary transition-colors"
-              >
-                Tentang Kami
-              </Link>
-              <Link
-                href="/company"
-                className="text-gray-700 hover:text-primary transition-colors"
-              >
-                Struktur
-              </Link>
+            <Link href="/about" className="text-primary font-medium">
+              Tentang Kami
+            </Link>
+            <Link
+              href="/company"
+              className="text-gray-700 hover:text-primary transition-colors"
+            >
+              Struktur
+            </Link>
 
-              <Link
-                href="/gallery"
-                className="text-gray-700 hover:text-primary transition-colors"
-              >
-                Galeri
-              </Link>
-              <Link
-                href="/career"
-                className="text-gray-700 hover:text-primary transition-colors"
-              >
-                Karir
-              </Link>
-              <Link href="/news" className="text-primary font-medium">
-                Berita
-              </Link>
-              <Link
-                href="/admin"
-                className="text-gray-700 hover:text-primary transition-colors"
-              >
-                Admin
-              </Link>
-              <Button className="bg-primary hover:bg-primary/90">
-                Hubungi Kami
-              </Button>
-            </nav>
-          </div>
+            <Link
+              href="/gallery"
+              className="text-gray-700 hover:text-primary transition-colors"
+            >
+              Galeri
+            </Link>
+            <Link
+              href="/career"
+              className="text-gray-700 hover:text-primary transition-colors"
+            >
+              Karir
+            </Link>
+            <Link
+              href="/news"
+              className="text-gray-700 hover:text-primary transition-colors"
+            >
+              Berita
+            </Link>
+            <Link
+              href="/admin"
+              className="text-gray-700 hover:text-primary transition-colors"
+            >
+              Admin
+            </Link>
+            <Button className="bg-primary hover:bg-primary/90">
+              Hubungi Kami
+            </Button>
+          </nav>
         </div>
       </header>
 
+      {/* Tombol kembali */}
       <div className="container mx-auto px-4 py-6">
         <Link href="/news">
           <Button
@@ -192,6 +156,8 @@ export default function NewsDetailPage() {
           </Button>
         </Link>
       </div>
+
+      {/* Konten berita */}
       <article className="container mx-auto px-4 pb-16">
         <div className="max-w-4xl mx-auto">
           <header className="mb-8">
@@ -220,6 +186,17 @@ export default function NewsDetailPage() {
             </div>
           </header>
 
+          {/* Gambar dari data berita */}
+          {newsItem.image && (
+            <div className="mb-8">
+              <img
+                src={newsItem.image}
+                alt={newsItem.title}
+                className="rounded-lg shadow-lg w-full h-auto object-cover"
+              />
+            </div>
+          )}
+
           <div className="prose prose-lg max-w-none">
             <div className="text-gray-700 leading-relaxed">
               {newsItem.content.split("\n\n").map((paragraph, index) => (
@@ -227,14 +204,6 @@ export default function NewsDetailPage() {
                   {paragraph}
                 </p>
               ))}
-              <div className="flex gap-2">
-                <div className="w-1/2 h-1/2">
-                  <img src="/inovasi.jpg" alt="" />
-                </div>
-                <div className="w-1/2 h-1/2">
-                  <img src="/inovasi1.jpeg" alt="" />
-                </div>
-              </div>
             </div>
           </div>
 
